@@ -1,0 +1,10 @@
+fastapi>=0.116,<1.0
+httpx>=0.28,<1.0
+langchain-openai>=1.0,<2.0
+langgraph>=1.0,<2.0
+Pillow>=11,<13
+PyMuPDF>=1.26,<2.0
+python-dotenv>=1.1,<2.0
+python-multipart>=0.0.20,<1.0
+typing-extensions>=4.12,<5.0
+uvicorn[standard]>=0.35,<1.0
