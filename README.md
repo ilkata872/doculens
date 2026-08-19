@@ -81,7 +81,8 @@ Install:
 ### 2. Clone the repository
 
 ```powershell
-git clone <your-repository-url>
+git clone https://github.com/ilkata872/doculens
+
 cd ocr-project
 ```
 
